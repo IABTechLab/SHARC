@@ -27,6 +27,9 @@ and this project adheres to a `MAJOR.MINOR.PATCH` convention where:
 - Documented creative-validator OMID attribution diagnostic buckets and
   measurement-layer limitations, with focused regression coverage for mixed
   subscriber attribution and vendor-host allowlist drift.
+- Added creative-validator OMID triage facets for expected vendor script-cache
+  observations and a `select` CLI command for rebuilding executable rerun
+  subsets from original normalized cases.
 
 ## [0.7.9] - 2026-06-03
 
