@@ -1,14 +1,23 @@
-A **Contributor License Agreement (CLA)** defines the terms under which intellectual property has been contributed to a company/project. The purpose of a CLA is to ensure that IAB Tech Lab has the necessary grants of rights over all contributions to allow them to be distributed under the chosen license.
+# Contribution Terms (IPR)
 
-Contributors to the projects will be made under one or more roles as defined below:
+**Read this before filing any issues and Pull Requests..**
 
-- **Project Release Manager** is overall responsible for the development of the project and has write access to the repository
-- **Committer** is a developer with write access to the repository and responsible for making final changes.
-- **Developer** is a contributor to the project in form of code or documentation and may take on other responsibilities for managing the project
+By submitting a contribution to this repository (including a pull request, issue, comment, or other material), you agree, on behalf of yourself and any entity you represent, that:
 
-All contributors who wish to or are required to have write access **(Committers)** need to be/do one of the following:
+**(a) Copyright.** Your contribution is licensed to IAB Tech Lab under the license as described in LICENSE file in this repository. For example, it is Creative Commons Attribution 3.0 or 4.0 License for specifications and guidance documents and for software code in the repository, the Apache License 2.0, and may be used, modified, and made available to the public under that license.
 
-- Be a member of a Tech Lab member company (no additional paperwork required)
-- OR execute the [Contributor License Agreement](https://iabtechlab.com/wp-content/uploads/2021/07/IAB-TL-Contributor-License-Agreement.pdf) 
+**(b) Patents.** You grant IAB Tech Lab and each implementer of the this Specification and/or Software a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable license under any patent claims owned or controlled by you or your affiliates that are necessarily infringed by implementing the portions of the Specification that incorporate your contribution, to make, have made, use, sell, offer to sell, import, and otherwise distribute implementations of the Specification and /or Software. This license terminates as to any party that asserts a patent infringement claim against an implementation of the Specification.
 
-To become a **Committer**, please email [support@iabtechlab.com](mailto:support@iabtechlab.com) with the link to the project repository to which you’d like to commit as well as the signed copy of the Contributor License Agreement if required.
+**(c) Authority.** You have the right to submit the contribution and grant these licenses, including, if you are contributing on behalf of your employer, your employer's authorization.
+
+**(d) IAB Tech Lab members.** If you are an IAB Tech Lab member, your contributions remain subject to the [IAB Tech Lab IPR Policy,](https://iabtechlab.com/ipr-iab-techlab/acknowledge-ipr/) which controls in the event of any conflict with these terms.
+
+If you cannot agree to these terms, please do not submit a contribution and contact support@iabtechlab.com instead.
+
+Licensing of the repository:  Full terms are described in LICENSE
+
+**Do not file anything you consider confidential. This repository is public. Rate cards, deal terms, client names and inventory data filed here are public the moment you press submit. Anonymise your examples.**
+
+## Code of conduct
+
+Participation is governed by CODE_OF_CONDUCT.md. Debate the specification, not the people commenting on it.
